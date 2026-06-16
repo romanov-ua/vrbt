@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Program Files\vrbt_full_project\vrbt_driver\driver_vrbt\build_win64\CMakeFiles\f51905240af0f2853ab81c18add1ee63\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{56C97DCC-4615-3424-910C-A1A331F8B151}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

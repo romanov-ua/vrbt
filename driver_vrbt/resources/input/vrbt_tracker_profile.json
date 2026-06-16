@@ -1,0 +1,7 @@
+{
+   "jsonid" : "input_profile",
+   "controller_type" : "vrbt_tracker",
+   "device_class" : "tracker",
+   "input_bindingui_mode" : "tracker",
+   "input_source" : {}
+}

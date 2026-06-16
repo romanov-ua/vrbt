@@ -1,0 +1,1543 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-11.0.18.10-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\AmneziaWG\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Ruby40-x64\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Uygun\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.2.5\\bin"
+        - "C:\\Users\\Uygun\\yandex-cloud\\bin"
+        - "C:\\Packer"
+        - "C:\\Users\\Uygun\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.1\\bin"
+        - "C:\\Users\\Uygun\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA Community Edition 2024.3\\bin"
+        - "C:\\texlive\\2025\\bin\\windows"
+        - "C:\\Users\\Uygun\\.diversion\\bin"
+        - "C:\\Program Files (x86)\\FreeFem++"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Python\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.11.9+a69bbaaf5 ╨┤╨╗╤П .NET Framework
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.04.2026 13:06:33.
+      
+      ╨Я╤А╨╛╨╡╨║╤В "C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\4.3.2\\CompilerIdC\\CompilerIdC.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      PrepareForBuild:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\".
+        ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\4.3.2\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ╨д╨░╨╣╨╗ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\4.3.2\\CompilerIdC\\CompilerIdC.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      
+      ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+          ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+          ╨Ю╤И╨╕╨▒╨╛╨║: 0
+      
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.51
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/4.3.2/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/AmneziaWG/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Ruby40-x64/bin/"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/"
+      - "C:/Users/Uygun/yandex-cloud/bin/"
+      - "C:/Packer/"
+      - "C:/Users/Uygun/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/"
+      - "C:/Users/Uygun/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/"
+      - "C:/texlive/2025/bin/windows/"
+      - "C:/Users/Uygun/.diversion/bin/"
+      - "C:/Program Files (x86)/FreeFem++/"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-11.0.18.10-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\AmneziaWG\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Ruby40-x64\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Uygun\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.2.5\\bin"
+        - "C:\\Users\\Uygun\\yandex-cloud\\bin"
+        - "C:\\Packer"
+        - "C:\\Users\\Uygun\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.1\\bin"
+        - "C:\\Users\\Uygun\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA Community Edition 2024.3\\bin"
+        - "C:\\texlive\\2025\\bin\\windows"
+        - "C:\\Users\\Uygun\\.diversion\\bin"
+        - "C:\\Program Files (x86)\\FreeFem++"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Python\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/AmneziaWG/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Ruby40-x64/bin/"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/"
+      - "C:/Users/Uygun/yandex-cloud/bin/"
+      - "C:/Packer/"
+      - "C:/Users/Uygun/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/"
+      - "C:/Users/Uygun/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/"
+      - "C:/texlive/2025/bin/windows/"
+      - "C:/Users/Uygun/.diversion/bin/"
+      - "C:/Program Files (x86)/FreeFem++/"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/lld-link.com"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/lld-link.exe"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link.com"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link.exe"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/AmneziaWG/lld-link.com"
+      - "C:/Program Files/AmneziaWG/lld-link.exe"
+      - "C:/Program Files/AmneziaWG/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Ruby40-x64/bin/lld-link.com"
+      - "C:/Ruby40-x64/bin/lld-link.exe"
+      - "C:/Ruby40-x64/bin/lld-link"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/lld-link.com"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/lld-link"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/lld-link"
+      - "C:/Users/Uygun/yandex-cloud/bin/lld-link.com"
+      - "C:/Users/Uygun/yandex-cloud/bin/lld-link.exe"
+      - "C:/Users/Uygun/yandex-cloud/bin/lld-link"
+      - "C:/Packer/lld-link.com"
+      - "C:/Packer/lld-link.exe"
+      - "C:/Packer/lld-link"
+      - "C:/Users/Uygun/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Uygun/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Roaming/npm/lld-link"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/lld-link"
+      - "C:/Users/Uygun/.dotnet/tools/lld-link.com"
+      - "C:/Users/Uygun/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Uygun/.dotnet/tools/lld-link"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/lld-link"
+      - "C:/texlive/2025/bin/windows/lld-link.com"
+      - "C:/texlive/2025/bin/windows/lld-link.exe"
+      - "C:/texlive/2025/bin/windows/lld-link"
+      - "C:/Users/Uygun/.diversion/bin/lld-link.com"
+      - "C:/Users/Uygun/.diversion/bin/lld-link.exe"
+      - "C:/Users/Uygun/.diversion/bin/lld-link"
+      - "C:/Program Files (x86)/FreeFem++/lld-link.com"
+      - "C:/Program Files (x86)/FreeFem++/lld-link.exe"
+      - "C:/Program Files (x86)/FreeFem++/lld-link"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/lld-link.com"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-11.0.18.10-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\AmneziaWG\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Ruby40-x64\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Uygun\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.2.5\\bin"
+        - "C:\\Users\\Uygun\\yandex-cloud\\bin"
+        - "C:\\Packer"
+        - "C:\\Users\\Uygun\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.1\\bin"
+        - "C:\\Users\\Uygun\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA Community Edition 2024.3\\bin"
+        - "C:\\texlive\\2025\\bin\\windows"
+        - "C:\\Users\\Uygun\\.diversion\\bin"
+        - "C:\\Program Files (x86)\\FreeFem++"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Python\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/AmneziaWG/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Ruby40-x64/bin/"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/"
+      - "C:/Users/Uygun/yandex-cloud/bin/"
+      - "C:/Packer/"
+      - "C:/Users/Uygun/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/"
+      - "C:/Users/Uygun/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/"
+      - "C:/texlive/2025/bin/windows/"
+      - "C:/Users/Uygun/.diversion/bin/"
+      - "C:/Program Files (x86)/FreeFem++/"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-11.0.18.10-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\AmneziaWG\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Ruby40-x64\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Uygun\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.2.5\\bin"
+        - "C:\\Users\\Uygun\\yandex-cloud\\bin"
+        - "C:\\Packer"
+        - "C:\\Users\\Uygun\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.1\\bin"
+        - "C:\\Users\\Uygun\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA Community Edition 2024.3\\bin"
+        - "C:\\texlive\\2025\\bin\\windows"
+        - "C:\\Users\\Uygun\\.diversion\\bin"
+        - "C:\\Program Files (x86)\\FreeFem++"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Python\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/AmneziaWG/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Ruby40-x64/bin/"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/"
+      - "C:/Users/Uygun/yandex-cloud/bin/"
+      - "C:/Packer/"
+      - "C:/Users/Uygun/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/"
+      - "C:/Users/Uygun/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/"
+      - "C:/texlive/2025/bin/windows/"
+      - "C:/Users/Uygun/.diversion/bin/"
+      - "C:/Program Files (x86)/FreeFem++/"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/mt"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/mt.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/mt.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/mt"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/mt.com"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/mt.exe"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/ProgramData/chocolatey/bin/mt.com"
+      - "C:/ProgramData/chocolatey/bin/mt.exe"
+      - "C:/ProgramData/chocolatey/bin/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/Program Files/TortoiseSVN/bin/mt.com"
+      - "C:/Program Files/TortoiseSVN/bin/mt.exe"
+      - "C:/Program Files/TortoiseSVN/bin/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/mt.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/mt.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Program Files/AmneziaWG/mt.com"
+      - "C:/Program Files/AmneziaWG/mt.exe"
+      - "C:/Program Files/AmneziaWG/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Ruby40-x64/bin/mt.com"
+      - "C:/Ruby40-x64/bin/mt.exe"
+      - "C:/Ruby40-x64/bin/mt"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/mt.com"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/mt.exe"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/mt"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/mt.com"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/mt.exe"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/mt"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/mt.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/mt.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/mt"
+      - "C:/Users/Uygun/yandex-cloud/bin/mt.com"
+      - "C:/Users/Uygun/yandex-cloud/bin/mt.exe"
+      - "C:/Users/Uygun/yandex-cloud/bin/mt"
+      - "C:/Packer/mt.com"
+      - "C:/Packer/mt.exe"
+      - "C:/Packer/mt"
+      - "C:/Users/Uygun/AppData/Roaming/npm/mt.com"
+      - "C:/Users/Uygun/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/Uygun/AppData/Roaming/npm/mt"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/mt.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/mt.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/mt"
+      - "C:/Users/Uygun/.dotnet/tools/mt.com"
+      - "C:/Users/Uygun/.dotnet/tools/mt.exe"
+      - "C:/Users/Uygun/.dotnet/tools/mt"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/mt.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/mt.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/mt"
+      - "C:/texlive/2025/bin/windows/mt.com"
+      - "C:/texlive/2025/bin/windows/mt.exe"
+      - "C:/texlive/2025/bin/windows/mt"
+      - "C:/Users/Uygun/.diversion/bin/mt.com"
+      - "C:/Users/Uygun/.diversion/bin/mt.exe"
+      - "C:/Users/Uygun/.diversion/bin/mt"
+      - "C:/Program Files (x86)/FreeFem++/mt.com"
+      - "C:/Program Files (x86)/FreeFem++/mt.exe"
+      - "C:/Program Files (x86)/FreeFem++/mt"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/mt.com"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/mt.exe"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-11.0.18.10-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\AmneziaWG\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Ruby40-x64\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Uygun\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.2.5\\bin"
+        - "C:\\Users\\Uygun\\yandex-cloud\\bin"
+        - "C:\\Packer"
+        - "C:\\Users\\Uygun\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.1\\bin"
+        - "C:\\Users\\Uygun\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA Community Edition 2024.3\\bin"
+        - "C:\\texlive\\2025\\bin\\windows"
+        - "C:\\Users\\Uygun\\.diversion\\bin"
+        - "C:\\Program Files (x86)\\FreeFem++"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Python\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/AmneziaWG/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Ruby40-x64/bin/"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/"
+      - "C:/Users/Uygun/yandex-cloud/bin/"
+      - "C:/Packer/"
+      - "C:/Users/Uygun/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/"
+      - "C:/Users/Uygun/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/"
+      - "C:/texlive/2025/bin/windows/"
+      - "C:/Users/Uygun/.diversion/bin/"
+      - "C:/Program Files (x86)/FreeFem++/"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-11.0.18.10-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\AmneziaWG\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Ruby40-x64\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Uygun\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.2.5\\bin"
+        - "C:\\Users\\Uygun\\yandex-cloud\\bin"
+        - "C:\\Packer"
+        - "C:\\Users\\Uygun\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.1\\bin"
+        - "C:\\Users\\Uygun\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA Community Edition 2024.3\\bin"
+        - "C:\\texlive\\2025\\bin\\windows"
+        - "C:\\Users\\Uygun\\.diversion\\bin"
+        - "C:\\Program Files (x86)\\FreeFem++"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Python\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-11.0.18.10-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\AmneziaWG\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Ruby40-x64\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Uygun\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.2.5\\bin"
+        - "C:\\Users\\Uygun\\yandex-cloud\\bin"
+        - "C:\\Packer"
+        - "C:\\Users\\Uygun\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.1\\bin"
+        - "C:\\Users\\Uygun\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA Community Edition 2024.3\\bin"
+        - "C:\\texlive\\2025\\bin\\windows"
+        - "C:\\Users\\Uygun\\.diversion\\bin"
+        - "C:\\Program Files (x86)\\FreeFem++"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Python\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.11.9+a69bbaaf5 ╨┤╨╗╤П .NET Framework
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.04.2026 13:06:33.
+      
+      ╨Я╤А╨╛╨╡╨║╤В "C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\4.3.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      PrepareForBuild:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\".
+        ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\4.3.2\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ╨д╨░╨╣╨╗ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\4.3.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      
+      ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+          ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+          ╨Ю╤И╨╕╨▒╨╛╨║: 0
+      
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.34
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/4.3.2/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/AmneziaWG/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Ruby40-x64/bin/"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/"
+      - "C:/Users/Uygun/yandex-cloud/bin/"
+      - "C:/Packer/"
+      - "C:/Users/Uygun/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/"
+      - "C:/Users/Uygun/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/"
+      - "C:/texlive/2025/bin/windows/"
+      - "C:/Users/Uygun/.diversion/bin/"
+      - "C:/Program Files (x86)/FreeFem++/"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/lld-link.com"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/lld-link.exe"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link.com"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link.exe"
+      - "C:/Program Files/TortoiseSVN/bin/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/AmneziaWG/lld-link.com"
+      - "C:/Program Files/AmneziaWG/lld-link.exe"
+      - "C:/Program Files/AmneziaWG/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Ruby40-x64/bin/lld-link.com"
+      - "C:/Ruby40-x64/bin/lld-link.exe"
+      - "C:/Ruby40-x64/bin/lld-link"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/lld-link.com"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/lld-link"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/lld-link"
+      - "C:/Users/Uygun/yandex-cloud/bin/lld-link.com"
+      - "C:/Users/Uygun/yandex-cloud/bin/lld-link.exe"
+      - "C:/Users/Uygun/yandex-cloud/bin/lld-link"
+      - "C:/Packer/lld-link.com"
+      - "C:/Packer/lld-link.exe"
+      - "C:/Packer/lld-link"
+      - "C:/Users/Uygun/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Uygun/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Roaming/npm/lld-link"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/lld-link"
+      - "C:/Users/Uygun/.dotnet/tools/lld-link.com"
+      - "C:/Users/Uygun/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Uygun/.dotnet/tools/lld-link"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/lld-link"
+      - "C:/texlive/2025/bin/windows/lld-link.com"
+      - "C:/texlive/2025/bin/windows/lld-link.exe"
+      - "C:/texlive/2025/bin/windows/lld-link"
+      - "C:/Users/Uygun/.diversion/bin/lld-link.com"
+      - "C:/Users/Uygun/.diversion/bin/lld-link.exe"
+      - "C:/Users/Uygun/.diversion/bin/lld-link"
+      - "C:/Program Files (x86)/FreeFem++/lld-link.com"
+      - "C:/Program Files (x86)/FreeFem++/lld-link.exe"
+      - "C:/Program Files (x86)/FreeFem++/lld-link"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/lld-link.com"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/lld-link.exe"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-11.0.18.10-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\AmneziaWG\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Ruby40-x64\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Uygun\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.2.5\\bin"
+        - "C:\\Users\\Uygun\\yandex-cloud\\bin"
+        - "C:\\Packer"
+        - "C:\\Users\\Uygun\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.1\\bin"
+        - "C:\\Users\\Uygun\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA Community Edition 2024.3\\bin"
+        - "C:\\texlive\\2025\\bin\\windows"
+        - "C:\\Users\\Uygun\\.diversion\\bin"
+        - "C:\\Program Files (x86)\\FreeFem++"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Python\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:592 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:565 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/TortoiseSVN/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/AmneziaWG/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Ruby40-x64/bin/"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/"
+      - "C:/Users/Uygun/yandex-cloud/bin/"
+      - "C:/Packer/"
+      - "C:/Users/Uygun/AppData/Roaming/npm/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/"
+      - "C:/Users/Uygun/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/"
+      - "C:/texlive/2025/bin/windows/"
+      - "C:/Users/Uygun/.diversion/bin/"
+      - "C:/Program Files (x86)/FreeFem++/"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files/driver_vrbt/bin/"
+      - "C:/Program Files/driver_vrbt/sbin/"
+      - "C:/Program Files/driver_vrbt/"
+    searched_directories:
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/rc.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/rc.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/rc"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/rc.com"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/rc.exe"
+      - "C:/Program Files/Microsoft/jdk-11.0.18.10-hotspot/bin/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/ProgramData/chocolatey/bin/rc.com"
+      - "C:/ProgramData/chocolatey/bin/rc.exe"
+      - "C:/ProgramData/chocolatey/bin/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/Program Files/TortoiseSVN/bin/rc.com"
+      - "C:/Program Files/TortoiseSVN/bin/rc.exe"
+      - "C:/Program Files/TortoiseSVN/bin/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/rc.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/rc.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Program Files/AmneziaWG/rc.com"
+      - "C:/Program Files/AmneziaWG/rc.exe"
+      - "C:/Program Files/AmneziaWG/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Ruby40-x64/bin/rc.com"
+      - "C:/Ruby40-x64/bin/rc.exe"
+      - "C:/Ruby40-x64/bin/rc"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/Uygun/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/rc.com"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/rc.exe"
+      - "C:/Users/Uygun/AppData/Local/Android/Sdk/platform-tools/rc"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/rc.com"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/rc.exe"
+      - "C:/Users/Uygun/AppData/Local/GitHubDesktop/bin/rc"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/Uygun/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/rc.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/rc.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.2.5/bin/rc"
+      - "C:/Users/Uygun/yandex-cloud/bin/rc.com"
+      - "C:/Users/Uygun/yandex-cloud/bin/rc.exe"
+      - "C:/Users/Uygun/yandex-cloud/bin/rc"
+      - "C:/Packer/rc.com"
+      - "C:/Packer/rc.exe"
+      - "C:/Packer/rc"
+      - "C:/Users/Uygun/AppData/Roaming/npm/rc.com"
+      - "C:/Users/Uygun/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/Uygun/AppData/Roaming/npm/rc"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/rc.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/rc.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.2.1/bin/rc"
+      - "C:/Users/Uygun/.dotnet/tools/rc.com"
+      - "C:/Users/Uygun/.dotnet/tools/rc.exe"
+      - "C:/Users/Uygun/.dotnet/tools/rc"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/rc.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/rc.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3/bin/rc"
+      - "C:/texlive/2025/bin/windows/rc.com"
+      - "C:/texlive/2025/bin/windows/rc.exe"
+      - "C:/texlive/2025/bin/windows/rc"
+      - "C:/Users/Uygun/.diversion/bin/rc.com"
+      - "C:/Users/Uygun/.diversion/bin/rc.exe"
+      - "C:/Users/Uygun/.diversion/bin/rc"
+      - "C:/Program Files (x86)/FreeFem++/rc.com"
+      - "C:/Program Files (x86)/FreeFem++/rc.exe"
+      - "C:/Program Files (x86)/FreeFem++/rc"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/rc.com"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/rc.exe"
+      - "C:/Users/Uygun/AppData/Local/Python/bin/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files/driver_vrbt/bin/rc.com"
+      - "C:/Program Files/driver_vrbt/bin/rc.exe"
+      - "C:/Program Files/driver_vrbt/bin/rc"
+      - "C:/Program Files/driver_vrbt/sbin/rc.com"
+      - "C:/Program Files/driver_vrbt/sbin/rc.exe"
+      - "C:/Program Files/driver_vrbt/sbin/rc"
+      - "C:/Program Files/driver_vrbt/rc.com"
+      - "C:/Program Files/driver_vrbt/rc.exe"
+      - "C:/Program Files/driver_vrbt/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\Microsoft\\jdk-11.0.18.10-hotspot\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\TortoiseSVN\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\AmneziaWG\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Ruby40-x64\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Uygun\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.2.5\\bin"
+        - "C:\\Users\\Uygun\\yandex-cloud\\bin"
+        - "C:\\Packer"
+        - "C:\\Users\\Uygun\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.1\\bin"
+        - "C:\\Users\\Uygun\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA Community Edition 2024.3\\bin"
+        - "C:\\texlive\\2025\\bin\\windows"
+        - "C:\\Users\\Uygun\\.diversion\\bin"
+        - "C:\\Program Files (x86)\\FreeFem++"
+        - "C:\\Users\\Uygun\\AppData\\Local\\Python\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/driver_vrbt"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files/driver_vrbt"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/CMakeScratch/TryCompile-hmafwr"
+      binary: "C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/CMakeScratch/TryCompile-hmafwr"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/CMakeScratch/TryCompile-hmafwr'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_aebf1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.11.9+a69bbaaf5 ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.04.2026 13:06:34.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\CMakeScratch\\TryCompile-hmafwr\\cmTC_aebf1.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\CMakeScratch\\TryCompile-hmafwr\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_aebf1.dir\\Debug\\cmTC_aebf1.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_aebf1.dir\\Debug\\cmTC_aebf1.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_aebf1.dir\\Debug\\cmTC_aebf1.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_aebf1.dir\\Debug\\\\" /Fd"cmTC_aebf1.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.41.34123 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_aebf1.dir\\Debug\\\\" /Fd"cmTC_aebf1.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\CMakeScratch\\TryCompile-hmafwr\\Debug\\cmTC_aebf1.exe" /INCREMENTAL /ILK:"cmTC_aebf1.dir\\Debug\\cmTC_aebf1.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/CMakeScratch/TryCompile-hmafwr/Debug/cmTC_aebf1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/CMakeScratch/TryCompile-hmafwr/Debug/cmTC_aebf1.lib" /MACHINE:X64  /machine:x64 cmTC_aebf1.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_aebf1.vcxproj -> C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\CMakeScratch\\TryCompile-hmafwr\\Debug\\cmTC_aebf1.exe
+        FinalizeBuildStatus:
+          ╨д╨░╨╣╨╗ "cmTC_aebf1.dir\\Debug\\cmTC_aebf1.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_aebf1.dir\\Debug\\cmTC_aebf1.tlog\\cmTC_aebf1.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\CMakeScratch\\TryCompile-hmafwr\\cmTC_aebf1.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        
+        ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 0
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.33
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.41.34123.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/CMakeScratch/TryCompile-lexk1b"
+      binary: "C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/CMakeScratch/TryCompile-lexk1b"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/CMakeScratch/TryCompile-lexk1b'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_3cda9.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.11.9+a69bbaaf5 ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.04.2026 13:06:35.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\CMakeScratch\\TryCompile-lexk1b\\cmTC_3cda9.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\CMakeScratch\\TryCompile-lexk1b\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_3cda9.dir\\Debug\\cmTC_3cda9.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_3cda9.dir\\Debug\\cmTC_3cda9.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_3cda9.dir\\Debug\\cmTC_3cda9.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_3cda9.dir\\Debug\\\\" /Fd"cmTC_3cda9.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.41.34123 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_3cda9.dir\\Debug\\\\" /Fd"cmTC_3cda9.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\CMakeScratch\\TryCompile-lexk1b\\Debug\\cmTC_3cda9.exe" /INCREMENTAL /ILK:"cmTC_3cda9.dir\\Debug\\cmTC_3cda9.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/CMakeScratch/TryCompile-lexk1b/Debug/cmTC_3cda9.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Program Files/vrbt_full_project/vrbt_driver/driver_vrbt/build_win64/CMakeFiles/CMakeScratch/TryCompile-lexk1b/Debug/cmTC_3cda9.lib" /MACHINE:X64  /machine:x64 cmTC_3cda9.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_3cda9.vcxproj -> C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\CMakeScratch\\TryCompile-lexk1b\\Debug\\cmTC_3cda9.exe
+        FinalizeBuildStatus:
+          ╨д╨░╨╣╨╗ "cmTC_3cda9.dir\\Debug\\cmTC_3cda9.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_3cda9.dir\\Debug\\cmTC_3cda9.tlog\\cmTC_3cda9.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\Program Files\\vrbt_full_project\\vrbt_driver\\driver_vrbt\\build_win64\\CMakeFiles\\CMakeScratch\\TryCompile-lexk1b\\cmTC_3cda9.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        
+        ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 0
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.49
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.41.34123.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+...
